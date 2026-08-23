@@ -1,4 +1,4 @@
 i=1
-while i<=6:
-    print("I will cear UPSC 2027")
+while(i<=10):
+    print(i)
     i+=1
