@@ -1,5 +1,4 @@
-year=int(input("Enter the year:"))
-if year%400== 0 and year%4==0:
- print("Leap year")
-else:
- print("Not a leap year")
+i=1
+while i<=6:
+    print("I will cear UPSC 2027")
+    i+=1
