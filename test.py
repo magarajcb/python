@@ -1,5 +1,2 @@
-i=0
-while i<=10:
-    if i%2==0:
-        print(i)
-    i+=1        
+
+print(list(range(10,1,-1)))
