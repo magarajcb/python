@@ -1,2 +1,1 @@
-
-print(list(range(10,1,-1)))
+print("I ll becaome IAS wit all indai rank")
